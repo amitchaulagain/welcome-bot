@@ -1,0 +1,28 @@
+{
+  "bots": [
+    {
+      "name": "seek_bot",
+      "site": "https://www.seek.com.au",
+      "image": "/images/seek.png",
+      "description": "Automates job browsing and quick applications on Seek."
+    },
+    {
+      "name": "indeed_bot",
+      "site": "https://www.indeed.com",
+      "image": "/images/indeed.png",
+      "description": "Helps navigate job listings and apply on Indeed."
+    },
+    {
+      "name": "linkedin_bot",
+      "site": "https://www.linkedin.com/jobs",
+      "image": "/images/linkedin.png",
+      "description": "Assists in finding jobs and submitting applications via LinkedIn."
+    },
+    {
+      "name": "glassdoor_bot",
+      "site": "https://www.glassdoor.com/Job",
+      "image": "/images/glassdoor.png",
+      "description": "Scrapes job listings and company reviews on Glassdoor."
+    }
+  ]
+}
